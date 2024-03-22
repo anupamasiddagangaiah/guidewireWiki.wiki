@@ -24,6 +24,8 @@ Next Gen Testing Platform is a behavior driven development (BDD) based test auto
 # About
 Refer [https://dillinger.io/](https://dillinger.io/) to learn about framework
 
+Any questions on this please refer to [FAQ link](https://github.com/anupamasiddagangaiah/guidewireWiki/wiki/FAQ)
+
 ###  Introduction
 Refer [https://dillinger.io/](https://dillinger.io/) for introduction
 
